@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NORTH STEP — încălțăminte sport, stil și confort.">
+  <title>NORTH STEP | Magazin online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#">NORTH<span>STEP</span></a>
+    <nav><a href="#produse">Produse</a><a href="#despre">Despre noi</a><a href="#contact">Contact</a></nav>
+    <button class="cart-toggle" id="cartToggle" aria-label="Deschide coșul">Coș <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">NORTH STEP · COLECȚIA SELECTATĂ</p>
+        <h1>Fiecare pas<br><span>are stilul lui.</span></h1>
+        <p class="hero-sub">Descoperă încălțăminte sport aleasă pentru confortul și stilul tău.</p>
+        <a class="primary-btn" href="#produse">Vezi produsele <span>→</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="art-circle"></div>
+        <div class="art-label">MOVE<br>FORWARD.</div>
+        <div class="art-number">N° 01 / NORTH STEP</div>
+      </div>
+    </section>
+
+    <section class="trust-row">
+      <div><b>01</b><span>Stil modern</span></div>
+      <div><b>02</b><span>Modele selectate</span></div>
+      <div><b>03</b><span>Comandă simplă</span></div>
+    </section>
+
+    <section class="products-section" id="produse">
+      <div class="section-heading">
+        <div><p class="eyebrow">ALEGE PERECHEA TA</p><h2>Produse populare</h2></div>
+        <p class="muted">Prețurile sunt afișate în lei moldovenești.</p>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="about" id="despre">
+      <p class="eyebrow">DESPRE NORTH STEP</p>
+      <h2>Un pas înainte.<br><span>În fiecare zi.</span></h2>
+      <p>NORTH STEP aduce împreună modele sport și un stil simplu, modern. Alege perechea potrivită și pregătește-te pentru următorul pas.</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <div><p class="eyebrow">AI NEVOIE DE AJUTOR?</p><h2>Suntem aici<br>pentru tine.</h2></div>
+      <p>Ai întrebări despre produse sau mărimi? Scrie-ne și te ajutăm cu detaliile comenzii.</p>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#">NORTH<span>STEP</span></a><p>© 2026 NORTH STEP. Toate drepturile rezervate.</p></footer>
+
+  <div class="drawer-backdrop" id="backdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Coș de cumpărături">
+    <div class="drawer-head"><h2>Coșul tău</h2><button id="closeCart" class="close-btn" aria-label="Închide">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty">Coșul este gol momentan.</p></div>
+    <div class="cart-bottom">
+      <div class="total-line"><span>Total</span><strong id="cartTotal">0 MDL</strong></div>
+      <button class="primary-btn checkout-btn" id="checkoutBtn">Continuă comanda</button>
+      <p class="tiny-note">Comanda se confirmă după ce discutăm detaliile cu tine.</p>
+    </div>
+  </aside>
+
+  <dialog id="orderDialog">
+    <form method="dialog" id="orderForm">
+      <div class="dialog-head"><div><p class="eyebrow">ULTIMUL PAS</p><h2>Detalii comandă</h2></div><button class="close-btn" value="cancel" aria-label="Închide">×</button></div>
+      <label>Numele tău<input id="customerName" required placeholder="Nume și prenume"></label>
+      <label>Telefon<input id="customerPhone" required type="tel" placeholder="Ex. 06xxxxxxx"></label>
+      <label>Localitatea și adresa<input id="customerAddress" required placeholder="Unde dorești să primești comanda?"></label>
+      <p class="tiny-note">După completare, se va pregăti un mesaj cu produsele alese. Numărul WhatsApp al magazinului trebuie configurat înainte de lansare.</p>
+      <button class="primary-btn" id="sendOrder" type="submit">Pregătește comanda</button>
+      <p id="orderFeedback" class="feedback"></p>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
