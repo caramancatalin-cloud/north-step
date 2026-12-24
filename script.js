@@ -1,5 +1,5 @@
 const products = [
-  {id:1,name:"Salomon",brand:"SALOMON",price:1300,sizes:["40","41","42","43","44","45"],image:""},
+  {id:1,name:"Salomon",brand:"SALOMON",price:1300,sizes:["40","41","42","43","44","45"],image:""IMG_0298.jpeg""},
   {id:2,name:"ASICS",brand:"ASICS",price:1300,sizes:["40","41","42","43","44","45"],image:""},
   {id:3,name:"Nike ZoomX",brand:"NIKE",price:1450,sizes:["40","41","42","43","44","45"],image:""}
 ];
