@@ -11,7 +11,9 @@ grid.innerHTML = products.map(p => `
     <div class="product-image">
   <img src="images/${p.image}" alt="${p.name}" class="shoe-photo">
 </div>
-    <div class="product-info">
+    <div class="product-image">
+  <img src="images/${p.image}" alt="${p.name}" class="shoe-photo">
+</div>
       <div class="product-top"><div><h3>${p.name}</h3><div class="product-meta">Încălțăminte sport</div></div><div class="price">${money(p.price)}</div></div>
       <div class="product-actions">
         <select class="size-select" id="size-${p.id}" aria-label="Alege mărimea pentru ${p.name}">
