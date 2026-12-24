@@ -1,7 +1,7 @@
 const products = [
-  {id:1,name:"Nike Air Max",brand:"NIKE",price:1300,sizes:["40","41","42","43","44","45"]},
-  {id:2,name:"Salomon",brand:"SALOMON",price:1300,sizes:["40","41","42","43","44","45"]},
-  {id:3,name:"ASICS",brand:"ASICS",price:1450,sizes:["40","41","42","43","44","45"]}
+  {id:1,name:"Salomon",brand:"SALOMON",price:1300,sizes:["40","41","42","43","44","45"],image:""},
+  {id:2,name:"ASICS",brand:"ASICS",price:1300,sizes:["40","41","42","43","44","45"],image:""},
+  {id:3,name:"Nike ZoomX",brand:"NIKE",price:1450,sizes:["40","41","42","43","44","45"],image:""}
 ];
 let cart = [];
 const money = n => `${n.toLocaleString("ro-MD")} MDL`;
