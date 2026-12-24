@@ -8,7 +8,9 @@ const money = n => `${n.toLocaleString("ro-MD")} MDL`;
 const grid = document.getElementById("productGrid");
 grid.innerHTML = products.map(p => `
   <article class="product-card">
-    <div class="product-image"><span class="shoe-mark">${p.brand}</span></div>
+    <div class="product-image">
+  <img src="images/${p.image}" alt="${p.name}" class="shoe-photo">
+</div>
     <div class="product-info">
       <div class="product-top"><div><h3>${p.name}</h3><div class="product-meta">Încălțăminte sport</div></div><div class="price">${money(p.price)}</div></div>
       <div class="product-actions">
